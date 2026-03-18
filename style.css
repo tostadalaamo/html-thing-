@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+}
+
+.titulo {
+    font-family: sans-serif;
+}
+
+.items li {
+    font-size: 18px;
+    padding-top: 15px;
+    padding-right: 25px;
+    list-style-type: none;
+}
+
+.items li:hover {
+    transform: scale(120%);
+    transition: 400ms;
+}
